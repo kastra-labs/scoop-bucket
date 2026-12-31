@@ -1,16 +1,16 @@
 {
-    "version": "0.14.5",
+    "version": "0.14.6",
     "description": "Kastra Edge clients: kastrahook (agent hook bridge), kastra-edge (CLI), kastra-mcp (read-only MCP server), kastra-mcp-gateway (policy-gated MCP wrapper)",
     "homepage": "https://kastra.ai",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.5/kastra-edge-bundle-windows-amd64.zip",
-            "hash": "00ccc82b1d1d9a14742863ce67adccdd729231ec24af85f857a5a1efe79c484e"
+            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.6/kastra-edge-bundle-windows-amd64.zip",
+            "hash": "1e9b1ec0d3c12c39392e39d4f9b27efc21f822164b39954f0eb8a6e2ff39e735"
         },
         "arm64": {
-            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.5/kastra-edge-bundle-windows-arm64.zip",
-            "hash": "9e74db2eb2d79a0de46f4e29fd0af19150990e7b25860f5082704b5e10349598"
+            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.6/kastra-edge-bundle-windows-arm64.zip",
+            "hash": "f6c7db432270782a14d62c6cf3182e1dc3ab54175e6fff0df0e3cc53f5c1b81e"
         }
     },
     "bin": [
