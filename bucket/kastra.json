@@ -1,16 +1,16 @@
 {
-    "version": "0.14.6",
+    "version": "0.14.7",
     "description": "Kastra control-plane CLI: policy authoring, environments, evidence, incidents, checkpoints",
     "homepage": "https://kastra.ai",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.6/kastra-windows-amd64.zip",
-            "hash": "d7a43a005280663d3692b620424abce01af1192711ed96d2ceea0b31ffaf5ef2"
+            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.7/kastra-windows-amd64.zip",
+            "hash": "b358bba30bfa85abe5363b01c03e41cf05d10fccf3c7144b3fa96ce8d0e6ffd6"
         },
         "arm64": {
-            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.6/kastra-windows-arm64.zip",
-            "hash": "4ac0e28a590f3b4bc51ea09d5dbbf7af10887551e4c58b4aae3fc0cfff48acba"
+            "url": "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v0.14.7/kastra-windows-arm64.zip",
+            "hash": "7f41b81e84c5ccb0be15ce56e819e724645fd9a7493ba9dae0c8cb6d092f0bd7"
         }
     },
     "bin": [
